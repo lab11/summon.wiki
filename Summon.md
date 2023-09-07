@@ -1,6 +1,3 @@
-Summon
-======
-
 <img src="https://github.com/lab11/summon/blob/master/mobile-app/res/icon-android.png" alt="Summon" height="80" align="left"><i>The browser for the Web of Things. </i>
 <br />A platform for mobile devices that provides a convenient and scalable mechanism for IoT device interactivity, enabled by web-based interfaces and driven by the devices themselves.
 
