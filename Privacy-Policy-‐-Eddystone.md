@@ -8,8 +8,9 @@ Data Handling
 -------------
 
 The app does not collect or store personal user data. 
-As part of the functionality of the app, the user inputs a desired URL and protocol settings, which is cached locally on the user's phone.
-This is deleted and overwritten by any future user input.
+As part of the app's functionality, the user inputs a desired URL, which is cached locally on the user's phone.
+The URL is broadcast to nearby Bluetooth Low Energy devices in scanning mode (up to ~50m away). 
+The cached data is deleted and overwritten by any future user-inputted URL.
 When handling large URLS (longer than 17 characters), the app utilizes a third-party URL-shortening REST API, [is.gd](https://is.gd/). 
 Refer to the service's [privacy policy](https://is.gd/privacy.php) regarding its practices.
 
